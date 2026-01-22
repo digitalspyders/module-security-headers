@@ -1,0 +1,29 @@
+{
+    "name": "digitalspyders/module-security-headers",
+    "description": "Magento 2 module to add security headers like Referrer-Policy and Permissions-Policy",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": [
+        "MIT"
+    ],
+    "authors": [
+        {
+            "name": "Digital Spyders",
+            "email": "admin@digitalspyders.net",
+            "homepage": "https://github.com/digitalspyders",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "~7.3.0||~7.4.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "103.0.*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "DigitalSpyders\\SecurityHeaders\\": ""
+        }
+    }
+}
